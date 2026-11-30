@@ -52,7 +52,8 @@ window.GAMES = [
     genre: "",
     year: "",
     platform: "",
-    thumbnail: "assets/img/games/junsou.svg",       // TODO: 画像ができたら差し替え
+    thumbnail: "assets/img/games/junsou.jpg",
+    gallery: ["assets/img/games/junsou-gameplay.jpg"],
     video: "",
     description: "",
     tags: [],
