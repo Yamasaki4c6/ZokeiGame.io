@@ -490,20 +490,18 @@ a.news-item__inner:hover { border-color: var(--text); transform: translateX(4px)
    規約(RULE)ページ
    ========================================================= */
 .page__lead { margin: -24px 0 48px; color: var(--text-muted); font-size: .92rem; }
-.prose .rule-list, .rule-list { list-style: none; margin: 0 0 48px; padding: 0; counter-reset: rule; border-top: 1px solid var(--line); }
-.rule-list li {
-  counter-increment: rule; display: grid; grid-template-columns: 56px 160px minmax(0, 1fr); gap: 16px;
+.prose .rule-list, .rule-list { list-style: none; margin: 0 0 48px; padding: 0; border-top: 1px solid var(--line); }
+.rule-list > li {
+  display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 16px;
   padding: 24px 0; border-bottom: 1px solid var(--line);
 }
-.rule-list li::before {
-  content: counter(rule, decimal-leading-zero); font-family: var(--font-en); font-weight: 600;
-  font-size: .85rem; letter-spacing: .1em; color: var(--text-muted); padding-top: 2px;
-}
 .prose .rule-list h2 { margin: 0; padding: 0; border: 0; font-size: 1rem; }
-.rule-list p { margin: 0; }
+.rule-list__body p { margin: 0 0 12px; }
+.rule-list__body p:last-child { margin-bottom: 0; }
+.prose .rule-list__body ol { margin: 0 0 12px; padding-left: 1.5em; }
+.rule-list__body ol:last-child { margin-bottom: 0; }
 @media (max-width: 768px) {
-  .rule-list li { grid-template-columns: 40px minmax(0, 1fr); gap: 4px 12px; }
-  .rule-list p { grid-column: 2; }
+  .rule-list > li { grid-template-columns: minmax(0, 1fr); gap: 8px; }
 }
 
 /* =========================================================
