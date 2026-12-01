@@ -228,7 +228,6 @@
     body.appendChild(el("h3", "game-card__title", g.title));
     var m = meta(g);
     if (m) body.appendChild(el("p", "game-card__meta", m));
-    if (g.note) body.appendChild(el("p", "game-card__note", "※" + g.note));
     a.appendChild(body);
 
     a.addEventListener("click", function (e) {
