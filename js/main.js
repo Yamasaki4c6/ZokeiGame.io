@@ -228,6 +228,7 @@
     body.appendChild(el("h3", "game-card__title", g.title));
     var m = meta(g);
     if (m) body.appendChild(el("p", "game-card__meta", m));
+    if (g.note) body.appendChild(el("p", "game-card__note", "※" + g.note));
     a.appendChild(body);
 
     a.addEventListener("click", function (e) {
@@ -296,6 +297,9 @@
     });
     gal.hidden = !(g.gallery && g.gallery.length);
     dialog.querySelector(".game-dialog__credits").textContent = g.credits || "";
+    var note = dialog.querySelector(".game-dialog__note");
+    note.textContent = g.note ? "※" + g.note : "";
+    note.hidden = !g.note;
     var link = dialog.querySelector(".game-dialog__link");
     link.href = gameUrl(g);
     var external = /^https?:/.test(link.href) && g.url && /^https?:/.test(g.url);
