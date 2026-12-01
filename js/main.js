@@ -298,7 +298,10 @@
     dialog.querySelector(".game-dialog__credits").textContent = g.credits || "";
     var link = dialog.querySelector(".game-dialog__link");
     link.href = gameUrl(g);
-    link.textContent = g.url ? "公式サイト" : "公式サイト(準備中)";
+    var external = /^https?:/.test(link.href) && g.url && /^https?:/.test(g.url);
+    link.textContent = g.url ? (external ? "公式サイト ↗" : "公式サイト") : "公式サイト(準備中)";
+    if (external) { link.target = "_blank"; link.rel = "noopener noreferrer"; }
+    else { link.removeAttribute("target"); link.removeAttribute("rel"); }
     if (typeof dialog.showModal === "function") {
       dialog.showModal();
       document.body.classList.add("modal-open");
