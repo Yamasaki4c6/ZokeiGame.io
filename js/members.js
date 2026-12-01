@@ -9,9 +9,6 @@
  *  works  : 関わった作品(任意)
  */
 window.MEMBERS = [
-  // TODO: 実際の部員に書き換えてください
-  { name: "部員A", role: "代表", part: "プログラム", photo: "", x: "", works: ["布瑠の言"] },
-  { name: "部員B", role: "副代表", part: "グラフィック", photo: "", x: "", works: ["sara"] },
-  { name: "部員C", role: "", part: "サウンド", photo: "", x: "", works: [] },
-  { name: "部員D", role: "", part: "企画・シナリオ", photo: "", x: "", works: [] }
+  // 部員を載せるときは、次の形で1人1行ずつ追加してください。空のあいだは「準備中」と表示されます。
+  // { name: "名前", role: "部長", part: "プログラム", photo: "", x: "", works: ["布瑠の言"] },
 ];

@@ -86,7 +86,7 @@ window.GAMES = [
     video: "",
     youtube: "",
     description: "",
-    // note: カードと詳細に出す注意書き(不要になったら "" に)
+    // note: 詳細ダイアログに出す注意書き(不要になったら "" に)
     note: "開発初期段階のため、今後大きく変更される可能性があります。",
     tags: [],
     credits: "",
