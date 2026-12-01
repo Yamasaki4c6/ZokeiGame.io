@@ -11,8 +11,8 @@ window.SITE_CONFIG = {
   // 公式X
   xUrl: "https://x.com/zokeigame2026",
 
-  // TODO: 入部希望 Google フォームのURL
-  joinFormUrl: "https://forms.gle/your_form_id",
+  // 入部希望 Google フォームのURL
+  joinFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeF1YRGyDA35kOUAsYcRN435eHAL54eDjKh6Ksq-riROAG1xg/viewform?usp=dialog",
 
   // 規約(Notion)
   termsUrl: "https://app.notion.com/p/34be29e853ee8068adf4d0d574d83266",

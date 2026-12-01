@@ -30,7 +30,7 @@ window.GAMES = [
     description: "",
     tags: [],
     credits: "",
-    url: ""
+    url: "https://hurunokoto-web.pages.dev"
   },
   {
     id: "full",
