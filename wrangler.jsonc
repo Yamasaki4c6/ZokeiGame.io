@@ -1,6 +1,9 @@
 {
   "name": "zokeigame-io",
   "compatibility_date": "2026-12-06",
+  "routes": [
+    { "pattern": "zoukei.tsuruca.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"
