@@ -43,11 +43,11 @@ python3 -m http.server 8000
 # → http://localhost:8000/
 ```
 
-## 公開(GitHub Pages)
+## 公開(Cloudflare Workers)
 
-リポジトリの Settings → Pages → Build and deployment で
-「Deploy from a branch」/ `main` / `/ (root)` を選んで保存します。
-公開URLは `https://yamasaki4c6.github.io/ZokeiGame.io/` になります。
+`main` にpushすると Cloudflare Workers に自動でデプロイされます。
+公開URLは `https://zoukei.tsuruca.com/` です(設定は `wrangler.jsonc`)。
+ページ内のリンクは相対パスで書いてください(404.html のみ `/` 始まり)。
 
 ### 特設バナーを差し替える
 `js/site-config.js` の `featureBanner` に画像(1500×500 推奨)とリンク先を設定します。`image` を空にするとバナー欄ごと非表示になります。バナーは NEWS の一番上に小さめ(最大540px幅)で表示されます。
