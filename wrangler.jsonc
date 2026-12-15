@@ -4,6 +4,7 @@
   "routes": [
     { "pattern": "zoukei.tsuruca.com", "custom_domain": true }
   ],
+  "previews": {},
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"
