@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="jam.css?v=20261215">
+  <link rel="stylesheet" href="jam.css?v=20261215d">
 </head>
 <body>
   <a class="skip-link" href="#main">本文へスキップ</a>
@@ -24,33 +24,73 @@
       <a class="jam-logo" href="index.html">ZOKEI GAME JAM 2</a>
       <nav aria-label="特設サイトメニュー">
         <ul class="jam-tabs">
-          <li><a href="index.html" aria-current="page">TOP</a></li>
-          <li><a href="about.html">詳細</a></li>
-          <li class="jam-tabs__entry"><a href="entry.html">参加申し込み</a></li>
+          <li class="jam-tabs__entry"><a href="https://forms.gle/T5vWpcbCQg4WbVZDA" target="_blank" rel="noopener noreferrer">参加申し込み ↗</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="wrap">
-        <h1 class="display hero__title"><span>ZOKEI</span><span>GAME</span><span>JAM 2</span></h1>
-        <img class="hero__visual" src="../assets/img/gamejam2/chars-color.jpg" alt="妖精、帽子の女の子、緑のロボットのイラスト" width="1360" height="1027">
-        <div class="hero__meta">
-          <div>
-            <ul class="facts">
-          <li><span class="facts__label">日時</span><span>2027/3/19(金)〜3/26(金) 制作　3/27(土) 講評<small>(予定)</small></span></li>
-          <li><span class="facts__label">場所</span><span>造形大 + Discord</span></li>
-          <li><span class="facts__label">部費</span><span>1,000円<small>(上半期分)</small></span></li>
-        </ul>
-            <p class="hero__copy">一週間で、みんなでゲームを作る!</p>
-          </div>
-          <div class="btn-row">
-            <a class="btn btn--ink" href="entry.html">参加申し込み <span aria-hidden="true">→</span></a>
-            <a class="btn" href="about.html">詳細を見る <span aria-hidden="true">→</span></a>
-          </div>
+    <div class="wrap">
+      <div class="page-title">
+        <h1 class="page-title__main">第二回 ZOKEI GAMEJAM 2027</h1>
+        <p class="page-title__ja">一週間で、みんなでゲームを作る!</p>
+      </div>
+      <div class="entry-top">
+        <a class="entry-cta" href="https://forms.gle/T5vWpcbCQg4WbVZDA" target="_blank" rel="noopener noreferrer">
+          <span class="entry-cta__text">
+            <span class="entry-cta__en">ENTRY</span>
+            <span class="entry-cta__ja">参加申し込みは<wbr>コチラから</span>
+          </span>
+          <span class="entry-cta__arrow" aria-hidden="true">↗</span>
+        </a>
+        <p class="note">Googleフォームが別タブで開きます。申込締切:2027年3月18日(木)17:00</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="wrap split">
+        <div>
+          <h2 class="sec-head"><span class="sec-head__mark" aria-hidden="true">?</span>ゲームジャムってなに?</h2>
+          <p class="lead">当日に発表される<strong>「テーマ」</strong>にそって、決められた時間のなかでチームで1本のゲームをつくるイベントです。音楽のセッション(ジャム)のように、その場で集まった人どうしでアイデアを出し合いながらつくります。完成度よりも<strong>「つくってみること」</strong>を楽しむ場なので、ゲームづくりがはじめてでも大丈夫です。</p>
+          <p class="sub-head">プログラミングができなくても参加できます</p>
+          <ul class="chips">
+            <li>絵やドット絵を描ける</li>
+            <li>音楽・効果音をつくれる</li>
+            <li>アイデアを出すのが好き</li>
+            <li>プログラミングを試したい</li>
+            <li>ゲームをあそぶのが好き</li>
+          </ul>
         </div>
+        <img src="../assets/img/gamejam2/chars-color.jpg" alt="" width="1360" height="1027" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2 class="sec-head"><span class="sec-head__mark" aria-hidden="true">→</span>当日の流れ</h2>
+        <ol class="steps">
+          <li><span class="steps__num">01</span><span class="steps__time">3/19(金) 17:00</span><span class="steps__title">テーマ発表</span><span class="steps__note">お題は当日発表</span></li>
+          <li><span class="steps__num">02</span><span class="steps__time">3/19(金) テーマ発表後</span><span class="steps__title">チームを組む</span><span class="steps__note">ひとりで来てもOK</span></li>
+          <li><span class="steps__num">03</span><span class="steps__time">3/19(金)〜3/26(金) 23:59</span><span class="steps__title">つくる</span><span class="steps__note">絵・音・プログラム</span></li>
+          <li><span class="steps__num">04</span><span class="steps__time">3/27(土) <small>予定</small></span><span class="steps__title">発表・あそぶ</span><span class="steps__note">講評・できたゲームをみんなで</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2 class="sec-head"><span class="sec-head__mark" aria-hidden="true">i</span>開催概要</h2>
+        <table class="info">
+          <tr><th><span>日時</span></th><td>2027年3月19日(金)17:00 〜 3月26日(金)23:59 制作<br>3月27日(土) 講評<small>※講評日は予定です</small></td></tr>
+          <tr><th><span>場所</span></th><td>東京造形大学 + Discord</td></tr>
+          <tr><th><span>対象</span></th><td>どなたでも(初心者歓迎)</td></tr>
+          <tr><th><span>部費</span></th><td>1,000円(上半期分)</td></tr>
+          <tr><th><span>持ち物</span></th><td>パソコン、筆記用具</td></tr>
+          <tr><th><span>申込締切</span></th><td>2027年3月18日(木)17:00</td></tr>
+          <tr><th><span>主催</span></th><td>東京造形大学ゲーム研究会</td></tr>
+          <tr><th><span>問合せ</span></th><td>X:<a href="https://x.com/zokeigame2026" target="_blank" rel="noopener noreferrer">@zokeigame2026</a><br>メール:<a href="mailto:zokeigamesociety2026@gmail.com">zokeigamesociety2026@gmail.com</a></td></tr>
+        </table>
       </div>
     </section>
 
@@ -73,6 +113,7 @@
       <p>主催:東京造形大学ゲーム研究会</p>
       <ul class="jam-footer__links">
         <li><a href="https://x.com/zokeigame2026" target="_blank" rel="noopener noreferrer">お問い合わせ:X @zokeigame2026 ↗</a></li>
+        <li><a href="mailto:zokeigamesociety2026@gmail.com">メール:zokeigamesociety2026@gmail.com</a></li>
         <li><a href="../index.html">ゲーム研究会 公式サイトへ →</a></li>
       </ul>
       <p class="jam-footer__copy">&copy; 2026 Tokyo Zokei University Game Research Club</p>
