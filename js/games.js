@@ -16,6 +16,7 @@
  *  tags        : タグ(任意)
  *  credits     : 制作メンバー(任意)
  *  url         : 公式ページのURL。空文字 "" のままだと「準備中」ページに飛びます
+ *  x           : 公式XのURL(任意)。あると詳細に「公式X」ボタンが出ます
  */
 window.GAMES = [
   {
@@ -30,7 +31,8 @@ window.GAMES = [
     description: "",
     tags: [],
     credits: "",
-    url: "https://hurunokoto-web.pages.dev"
+    url: "https://hurunokoto-web.pages.dev",
+    x: "https://x.com/hurunokoto2026"
   },
   {
     id: "full",

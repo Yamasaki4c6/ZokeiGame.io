@@ -384,14 +384,16 @@ a.news-item__inner:hover { border-color: var(--text); transform: translateX(4px)
   border: 1px solid var(--thumb-line); background: #fff;
 }
 .game-dialog__credits { margin: 0 0 20px; font-size: .78rem; color: var(--text-muted); }
-.game-dialog__link { align-self: flex-start; }
+.game-dialog__links { display: flex; flex-wrap: wrap; gap: 12px; align-self: flex-start; }
 .game-dialog__link::after { content: "→"; }
+.game-dialog__link[target="_blank"]::after { content: none; }
 @media (max-width: 768px) {
   .game-dialog { width: calc(100% - 24px); max-height: calc(100dvh - 24px); }
   .game-dialog__head { height: 52px; padding-left: 16px; }
   .game-dialog__text { padding: 16px 16px 20px; }
   .game-dialog__desc { font-size: .88rem; margin-bottom: 12px; }
-  .game-dialog__link { align-self: stretch; min-width: 0; }
+  .game-dialog__links { align-self: stretch; flex-direction: column; }
+  .game-dialog__links .btn { min-width: 0; }
 }
 
 /* =========================================================

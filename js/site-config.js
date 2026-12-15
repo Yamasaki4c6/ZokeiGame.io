@@ -17,8 +17,8 @@ window.SITE_CONFIG = {
   // 規約(Notion)
   termsUrl: "https://app.notion.com/p/34be29e853ee8068adf4d0d574d83266",
 
-  // TODO: お問い合わせ用メールアドレス(不要なら空文字 "" にすると非表示)
-  contactEmail: "",
+  // お問い合わせ用メールアドレス(不要なら空文字 "" にすると非表示)
+  contactEmail: "zokeigamesociety2026@gmail.com",
 
   // トップの背景(5秒ごとに切り替わります)
   //   title : 左下に表示する作品名
