@@ -9,6 +9,7 @@
  */
 window.NEWS = [
   // TODO: 実際のお知らせに書き換えてください
+  { date: "2026.12.15", category: "EVENT", title: "「ZOKEI GAME JAM 2」特設サイトを公開しました。参加申し込み受付中です", url: "gamejam2/index.html" },
   { date: "2026.12.01", category: "GAME", title: "「Solo」のビジュアルを公開しました", url: "#games" },
   { date: "2026.11.30", category: "GAME", title: "「純走魔族学園」のビジュアルを公開しました", url: "#games" },
   { date: "2026.11.14", category: "INFO", title: "公式サイトを公開しました", url: "" },

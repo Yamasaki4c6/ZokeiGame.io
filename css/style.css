@@ -458,6 +458,14 @@ a.news-item__inner:hover { border-color: var(--text); transform: translateX(4px)
 .event-feature__body h3 { font-size: 1.1rem; margin-bottom: 16px; }
 .event-feature__body p { margin: 0 0 24px; }
 .event-feature__body .info-table { margin-bottom: 24px; }
+/* 特設サイトへのリンク(グレーアウトしたメインビジュアル) */
+.event-feature__special { position: relative; display: block; overflow: hidden; text-decoration: none; background: #fff; }
+.event-feature__special img { transition: opacity .3s; }
+.event-feature__special:hover img { opacity: .75; }
+.event-feature__special-label {
+  position: absolute; left: 0; bottom: 0; display: inline-flex; gap: 10px; padding: 10px 18px;
+  background: var(--text); color: #fff; font-family: var(--font-en); font-weight: 700; font-size: .78rem; letter-spacing: .14em;
+}
 .event-feature__photo { margin: 0; }
 .event-feature__photo img { width: 100%; height: auto; border: 1px solid var(--thumb-line); }
 .event-feature__photo figcaption { margin-top: 8px; font-size: .75rem; color: var(--text-muted); }
