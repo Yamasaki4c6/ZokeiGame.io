@@ -2,7 +2,7 @@
   "name": "zokeigame-io",
   "compatibility_date": "2026-12-06",
   "routes": [
-    { "pattern": "zoukei.tsuruca.com", "custom_domain": true }
+    { "pattern": "zoukei.tsuruca.com", "zone_name": "tsuruca.com", "custom_domain": true }
   ],
   "previews": {},
   "assets": {
