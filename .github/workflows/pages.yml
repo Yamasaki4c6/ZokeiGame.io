@@ -1,6 +1,8 @@
 # GitHub Pages へ公開するワークフロー
 # main に push すると、リポジトリ直下をそのまま公開します(ビルドなし)。
 # Actions タブの「Deploy to GitHub Pages」→「Run workflow」で手動実行もできます。
+# GitHub 公式のテンプレートと同じく、アップロード(build)と公開(deploy)を別ジョブに分けています。
+# 公開だけ失敗したときは、deploy ジョブだけ再実行できます。
 name: Deploy to GitHub Pages
 
 on:
@@ -15,19 +17,24 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
