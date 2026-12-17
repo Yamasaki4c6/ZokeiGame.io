@@ -397,25 +397,20 @@ a.news-item__inner:hover { border-color: var(--text); transform: translateX(4px)
 }
 
 /* =========================================================
-   EVENTS(Bento Grid:左にゲームジャム、右に LT・勉強会を2段)
+   EVENTS(2枚を横並び。左にゲームジャム、右に LT会/勉強会)
    ========================================================= */
 .event-grid {
   list-style: none; margin: 0; padding: 0;
-  display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-  grid-template-rows: auto auto; gap: 24px;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px;
 }
-.event-card--main { grid-row: 1 / span 2; }
 .event-card { display: flex; }
 .event-card__link { display: flex; flex-direction: column; width: 100%; text-decoration: none; }
 .event-card__thumb {
   position: relative; overflow: hidden; background: #151515; border: 1px solid var(--thumb-line);
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 4 / 3;
 }
-/* 左の大きいカードは右2段の高さに合わせて伸びる */
-.event-card--main .event-card__thumb { flex: 1; aspect-ratio: auto; min-height: 240px; }
-/* 縦長ポスターはタイトル部分(上寄り)を見せる */
+/* 縦長ポスターは引き延ばさず全体を表示 */
 .event-card--main .event-card__thumb { background: #0d1117; }
-/* 縦長ポスターを引き延ばさず全体を表示(仮置き) */
 .event-card--main .event-card__thumb img { object-fit: contain; }
 .event-card__thumb img {
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
@@ -425,16 +420,13 @@ a.news-item__inner:hover { border-color: var(--text); transform: translateX(4px)
 .event-card__body {
   flex: none; padding-top: 14px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
 }
-.event-card__title { font-size: 1rem; white-space: nowrap; }
-.event-card--main .event-card__title { font-size: 1.2rem; }
+.event-card__title { font-size: 1.1rem; white-space: nowrap; }
 .event-card__label {
   margin: 0; font-family: var(--font-en); font-weight: 600; font-size: .68rem; letter-spacing: .14em;
   color: var(--text-muted); white-space: nowrap;
 }
 @media (max-width: 768px) {
   .event-grid { grid-template-columns: 1fr; gap: 32px; }
-  .event-card--main { grid-row: auto; }
-  .event-card--main .event-card__thumb { aspect-ratio: 4 / 3; flex: none; min-height: 0; }
   .event-card__body { flex-direction: column; align-items: flex-start; gap: 2px; }
 }
 

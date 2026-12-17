@@ -19,18 +19,10 @@ window.EVENTS = [
   },
   {
     id: "lt",
-    title: "LT会",
-    label: "LIGHTNING TALK",
-    thumbnail: "assets/img/events/lt.svg",
-    summary: "制作の知見や好きなゲームについて、5分間で発表します。",
+    title: "LT会/勉強会",
+    label: "LT / STUDY",
+    thumbnail: "assets/img/events/lt-slide.jpg",
+    summary: "制作の知見や好きなゲームの発表と、ゲーム制作の技術を学ぶ会です。",
     url: "events/lt.html"
-  },
-  {
-    id: "study",
-    title: "勉強会",
-    label: "STUDY",
-    thumbnail: "assets/img/events/study.svg",
-    summary: "ゲームエンジンやプログラミング、グラフィックの技術を学びます。",
-    url: "events/study.html"
   }
 ];
