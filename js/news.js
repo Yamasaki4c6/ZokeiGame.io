@@ -9,6 +9,7 @@
  */
 window.NEWS = [
   // TODO: 実際のお知らせに書き換えてください
+  { date: "2026.12.22", category: "GAME", title: "「no.one.left」のビジュアルを公開しました", url: "#games" },
   { date: "2026.12.15", category: "GAME", title: "「布瑠の言」の公式Webサイトを開設しました", url: "https://hurunokoto-web.pages.dev" },
   { date: "2026.12.15", category: "GAME", title: "「布瑠の言」の公式Xを開設しました", url: "https://x.com/hurunokoto2026" },
   { date: "2026.12.15", category: "EVENT", title: "「ZOKEI GAME JAM 2」特設サイトを公開しました。参加申し込み受付中です", url: "gamejam2/index.html" },

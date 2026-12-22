@@ -35,6 +35,6 @@ window.SITE_CONFIG = {
   heroInterval: 5000,
   heroSlides: [
     { title: "布瑠の言", video: "assets/video/hurunokoto.mp4", image: "assets/img/hero-poster.jpg" },
-    { title: "sara", image: "assets/img/games/sara.jpg" }
+    { title: "no.one.left", image: "assets/img/games/no-one-left.jpg" }
   ]
 };
