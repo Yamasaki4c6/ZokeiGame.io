@@ -141,3 +141,35 @@ h1, h2, h3, p { margin: 0; }
 .jam-footer__links a { font-weight: 700; text-decoration: none; }
 .jam-footer__links a:hover { text-decoration: underline; }
 .jam-footer__copy { width: 100%; font-size: .75rem; color: var(--muted); }
+
+/* ---------- 参加スタイル(現地 / オンライン) ---------- */
+/* タイトル下のタグ */
+.style-tags { list-style: none; margin: 20px 0 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.style-tags li:not(.style-tags__or) {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 8px 18px 8px 8px; border: 2px solid var(--ink);
+  font-weight: 700; font-size: .95rem; line-height: 1.3;
+}
+.style-tags__en {
+  display: inline-block; padding: 3px 8px; background: var(--ink); color: #fff;
+  font-family: var(--font-display); font-size: .7rem; letter-spacing: .06em; line-height: 1.2;
+}
+.style-tags__or { font-family: var(--font-display); font-size: .9rem; text-transform: uppercase; }
+.style-tags__note { margin-top: 10px; font-weight: 700; font-size: .9rem; }
+
+/* 2つのカード */
+.styles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+.style-card { border: 2px solid var(--ink); padding: 24px 24px 20px; }
+.style-card:last-child { background: var(--ink); color: #fff; }
+.style-card__en { font-family: var(--font-display); font-size: .75rem; letter-spacing: .08em; opacity: .7; }
+.style-card__title { margin: 4px 0 16px; font-size: 1.35rem; font-weight: 700; line-height: 1.4; }
+.style-card__list { margin: 0; display: grid; gap: 10px; }
+.style-card__list div { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 12px; padding-top: 10px; border-top: 1px solid currentColor; }
+.style-card__list dt { font-weight: 700; font-size: .85rem; }
+.style-card__list dd { margin: 0; font-size: .92rem; }
+@media (max-width: 820px) { .styles { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .style-tags li:not(.style-tags__or) { font-size: .88rem; }
+  .style-card { padding: 20px 18px 16px; }
+  .style-card__list div { grid-template-columns: 1fr; gap: 2px; }
+}
