@@ -185,6 +185,10 @@ body.nav-open .site-header .nav-join { background: var(--text); color: #fff; bor
 .hero__slide video.is-ready { opacity: 1; }
 .hero__slide.is-active img { animation: hero-zoom 6s linear forwards; }
 @keyframes hero-zoom { from { transform: scale(1.06); } to { transform: scale(1); } }
+/* 画面より横長の画像は、ズームの代わりに左から右へゆっくりスライド(js/main.js が is-pan を付ける) */
+.hero__slide.is-pan img { object-position: 0% 50%; }
+.hero__slide.is-pan.is-active img { animation: hero-pan var(--pan-duration, 6.2s) linear forwards; }
+@keyframes hero-pan { from { object-position: 100% 50%; } to { object-position: 0% 50%; } }
 
 /* 下部20%に控えめな黒グラデーション(タイトルとバーを常に読めるように)+上部はヘッダー用 */
 .hero__shade {
@@ -227,6 +231,8 @@ body.nav-open .site-header .nav-join { background: var(--text); color: #fff; bor
 @keyframes dot-progress { to { transform: scaleX(1); } }
 
 @media (max-width: 768px) {
+  /* スマホでは縦を少し詰める(全画面だと横長の画像が切れすぎるため) */
+  .hero { height: 72vh; height: 72svh; min-height: 420px; }
   .hero__caption { left: 16px; bottom: 28px; }
   .hero__dots { right: 16px; bottom: 22px; gap: 8px; }
   .hero__dot { width: 36px; height: 32px; }

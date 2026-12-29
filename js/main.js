@@ -38,6 +38,18 @@
   var current = -1;
   var timer = null;
 
+  var panImages = [];
+  var heroEl = document.querySelector(".hero");
+  heroEl.style.setProperty("--pan-duration", (interval + 1200) + "ms");
+  function updatePan() {
+    var boxRatio = heroEl.clientWidth / Math.max(1, heroEl.clientHeight);
+    panImages.forEach(function (p) {
+      var w = p.img.naturalWidth, h = p.img.naturalHeight;
+      p.wrap.classList.toggle("is-pan", !!(w && h) && w / h > boxRatio * 1.05);
+    });
+  }
+  window.addEventListener("resize", updatePan);
+
   slidesData.forEach(function (d, i) {
     var wrap = el("div", "hero__slide");
     if (d.image) {
@@ -45,6 +57,11 @@
       img.src = d.image; img.alt = "";
       if (i > 0) img.loading = "lazy";
       wrap.appendChild(img);
+      // 動画のない画像だけのスライドで、画面より横長なら左から右へスライドさせる
+      if (!d.video) {
+        panImages.push({ img: img, wrap: wrap });
+        img.addEventListener("load", updatePan);
+      }
     }
     var v = null;
     if (d.video && !saveData) {
@@ -69,6 +86,7 @@
     dotsEl.appendChild(li);
     slides.push({ el: wrap, video: v, dot: b, title: d.title });
   });
+  updatePan();
   if (slides.length < 2) dotsEl.hidden = true;
   if (!autoplay) document.querySelector(".hero").classList.add("is-static");
 
